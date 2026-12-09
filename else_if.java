@@ -1,6 +1,6 @@
 import java.util.Scanner;
 public class else_if {
-    public static void main (String[] args){
+    public static void main (String[] args) {
         Scanner sc = new Scanner(System.in);
         IO.print("Enter your mark");
         int mark = sc.nextInt();
@@ -14,5 +14,6 @@ public class else_if {
         else{
             IO.println("Fail");
         }
+    sc.close();
     }
 }

@@ -4,12 +4,9 @@ public class even_or_odd {
         Scanner sc = new Scanner(System.in);
         IO.print("Enter a number:");
         int num = sc.nextInt();
-        if (num%2==0){
-            IO.println("Even");
-        }
-        else{
-            IO.println("Odd");
-        }
+        String result = (num%2==0) ? "Even" : "Odd";
+        IO.println(result);
+       
     sc.close();
     }
 

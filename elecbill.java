@@ -25,6 +25,6 @@ class ElectricBill{
             System.out.println("Your Bill is: "+bill);
         }
         
-        
+    sc.close();  
     }
 }
