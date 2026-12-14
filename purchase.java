@@ -39,6 +39,7 @@ class scanner{
                 double final_amnt = amnt;
                 System.out.println("FinalAmnt: "+final_amnt);
             }
+        sc.close();
         }
     }
 }

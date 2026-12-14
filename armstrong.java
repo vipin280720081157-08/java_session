@@ -35,6 +35,7 @@ class armstrong {
             else {
                 System.out.println(num + " is not an Armstrong number");
             }
+        sc.close();
         }
     }
 }
