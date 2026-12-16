@@ -4,6 +4,7 @@ public class concat_string {
         String n2 = "Python";
         String n3 = "Welcome";
         String n4 = n1 + " " + n2;
+        
         IO.println(n4);
 
         String result = n3.concat("to C++ programminhg");
