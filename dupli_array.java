@@ -21,6 +21,7 @@ public class dupli_array {
             }
             
         }
+        sc.close();
 
         
     }
