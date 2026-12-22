@@ -6,12 +6,12 @@ class emp {
     public void displayDetails(){
         System.out.println(salary);
         System.out.println(age);
-        System.out.println(dept);
+        System.out.println(dept);23
         System.out.println(name);
     }
 }
 
-class accessnodifier{
+class accessmodifier{
     public static void main(String[] args){
         emp e1 = new emp();
         e1.displayDetails();
