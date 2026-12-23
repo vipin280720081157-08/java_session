@@ -33,6 +33,7 @@ public class mat_add {
             }
             IO.println();
         }
+        sc.close();
         
 
     }

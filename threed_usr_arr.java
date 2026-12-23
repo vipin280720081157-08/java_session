@@ -25,5 +25,6 @@ public class threed_usr_arr {
                 IO.println();
             }
         }
+        sc.close();
     }
 }

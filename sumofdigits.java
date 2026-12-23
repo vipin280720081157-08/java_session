@@ -12,5 +12,6 @@ public class sumofdigits {
         int n = sc.nextInt();
         int r = sumd(n);
         IO.println(r);
+        sc.close();
     }
 }

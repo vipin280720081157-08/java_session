@@ -33,6 +33,8 @@ public class sub_arr {
             }
             IO.println();
         }
+
+        sc.close();
         
 
     }

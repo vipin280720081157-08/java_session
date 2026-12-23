@@ -19,5 +19,6 @@ public class two_d_array {
             }
             IO.println();
         }
+        sc.close();
     }
 }
