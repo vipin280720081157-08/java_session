@@ -16,5 +16,6 @@ public class exception_balance{
         catch(Exception e){
             System.out.println(e.getMessage());
         }
+        sc.close();
     }
 }

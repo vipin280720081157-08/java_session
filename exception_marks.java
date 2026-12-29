@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 class InvalidMarksException extends Exception {
     InvalidMarksException(String message) {
