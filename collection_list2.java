@@ -1,4 +1,3 @@
-
 import java.util.*;
 
 public class collection_list2 {
@@ -17,9 +16,9 @@ public class collection_list2 {
         for(String i : numbers){
             try{
                 validNumbers.add(Integer.parseInt(i));
-            }catch (NumberFormatException e){
+            }
+            catch (NumberFormatException e){
                 hasInvalidInputs = true;
-
             }
         }
         if(validNumbers.isEmpty()){
@@ -35,6 +34,3 @@ public class collection_list2 {
        sc.close();
     }
 }
-
-       
-
